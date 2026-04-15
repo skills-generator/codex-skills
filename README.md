@@ -14,10 +14,15 @@ Each skill lives under `skills/<skill-name>/` and is self-contained.
 ```text
 .
 ├── skills/
-│   └── vuln-poc-generate/
+│   ├── vuln-poc-generate/
+│   │   ├── SKILL.md
+│   │   ├── README.md
+│   │   ├── README.zh-CN.md
+│   │   ├── agents/openai.yaml
+│   │   ├── references/
+│   │   └── scripts/
+│   └── poc-repro-verify/
 │       ├── SKILL.md
-│       ├── README.md
-│       ├── README.zh-CN.md
 │       ├── agents/openai.yaml
 │       ├── references/
 │       └── scripts/
@@ -34,6 +39,13 @@ Generate and validate vulnerability PoCs from GitHub fix commit URLs.
 - English docs: [skills/vuln-poc-generate/README.md](skills/vuln-poc-generate/README.md)
 - 中文文档: [skills/vuln-poc-generate/README.zh-CN.md](skills/vuln-poc-generate/README.zh-CN.md)
 - Core definition: [skills/vuln-poc-generate/SKILL.md](skills/vuln-poc-generate/SKILL.md)
+
+### `poc-repro-verify`
+
+Run real vulnerable-vs-patched PoC reproduction checks with explicit verdict modes and machine-readable reports.
+
+- Core definition: [skills/poc-repro-verify/SKILL.md](skills/poc-repro-verify/SKILL.md)
+- Verification script: [skills/poc-repro-verify/scripts/verify_repro.py](skills/poc-repro-verify/scripts/verify_repro.py)
 
 ## Quick Start
 

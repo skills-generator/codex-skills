@@ -1,0 +1,4 @@
+interface:
+  display_name: "PoC Repro Verify"
+  short_description: "Run real vulnerable-vs-patched PoC verification."
+  default_prompt: "Given a GitHub fix commit URL or meta JSON, run real vulnerable-vs-patched verification using setup/check commands and produce a verification report with clear pass/fail criteria."
