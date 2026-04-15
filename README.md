@@ -26,6 +26,11 @@ Each skill lives under `skills/<skill-name>/` and is self-contained.
 │       ├── agents/openai.yaml
 │       ├── references/
 │       └── scripts/
+│   └── memory-assistant/
+│       ├── SKILL.md
+│       ├── agents/openai.yaml
+│       ├── references/
+│       └── scripts/
 ├── CONTRIBUTING.md
 └── LICENSE
 ```
@@ -46,6 +51,14 @@ Run real vulnerable-vs-patched PoC reproduction checks with explicit verdict mod
 
 - Core definition: [skills/poc-repro-verify/SKILL.md](skills/poc-repro-verify/SKILL.md)
 - Verification script: [skills/poc-repro-verify/scripts/verify_repro.py](skills/poc-repro-verify/scripts/verify_repro.py)
+
+### `memory-assistant`
+
+Capture, search, and recall durable project memory through a structured markdown log.
+
+- Core definition: [skills/memory-assistant/SKILL.md](skills/memory-assistant/SKILL.md)
+- Add memory: [skills/memory-assistant/scripts/add_memory.py](skills/memory-assistant/scripts/add_memory.py)
+- Search memory: [skills/memory-assistant/scripts/search_memory.py](skills/memory-assistant/scripts/search_memory.py)
 
 ## Quick Start
 

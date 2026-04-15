@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Assistant"
+  short_description: "Capture, search, and recall project memory quickly."
+  default_prompt: "Store important project context as memory notes, retrieve relevant memories by keyword/tag, and generate concise recall summaries for current tasks."
