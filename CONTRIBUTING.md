@@ -26,7 +26,7 @@ cd vuln-poc-generate-skill
 Recommended checks:
 
 ```bash
-python3 -m py_compile skill/scripts/*.py
+python3 -m py_compile skills/vuln-poc-generate/scripts/*.py
 ```
 
 ## Pull Request Guidelines
