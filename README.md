@@ -31,6 +31,11 @@ Each skill lives under `skills/<skill-name>/` and is self-contained.
 │       ├── agents/openai.yaml
 │       ├── references/
 │       └── scripts/
+│   └── skill-interop-converter/
+│       ├── SKILL.md
+│       ├── agents/openai.yaml
+│       ├── references/
+│       └── scripts/
 ├── CONTRIBUTING.md
 └── LICENSE
 ```
@@ -59,6 +64,14 @@ Capture, search, and recall durable project memory through a structured markdown
 - Core definition: [skills/memory-assistant/SKILL.md](skills/memory-assistant/SKILL.md)
 - Add memory: [skills/memory-assistant/scripts/add_memory.py](skills/memory-assistant/scripts/add_memory.py)
 - Search memory: [skills/memory-assistant/scripts/search_memory.py](skills/memory-assistant/scripts/search_memory.py)
+
+### `skill-interop-converter`
+
+Convert skill folders between Codex and Claude-style layouts with mapping notes and conversion reports.
+
+- Core definition: [skills/skill-interop-converter/SKILL.md](skills/skill-interop-converter/SKILL.md)
+- Codex -> Claude: [skills/skill-interop-converter/scripts/codex_to_claude.py](skills/skill-interop-converter/scripts/codex_to_claude.py)
+- Claude -> Codex: [skills/skill-interop-converter/scripts/claude_to_codex.py](skills/skill-interop-converter/scripts/claude_to_codex.py)
 
 ## Quick Start
 

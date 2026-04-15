@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Interop Converter"
+  short_description: "Convert skills between Codex and Claude formats."
+  default_prompt: "Convert a skill directory between Codex and Claude-style layouts, preserving scripts and references, and emit a conversion report with assumptions and mapping notes."
